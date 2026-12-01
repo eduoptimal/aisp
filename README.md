@@ -1,0 +1,2 @@
+docs/tex
+docs/drafts
