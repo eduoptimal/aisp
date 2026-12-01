@@ -1,4 +1,4 @@
-# AISP
+# AISP — AI Safety Protocol
 
 **AI safety standard for fail-closed behaviour, grounded in machine certifiability theory.**
 
